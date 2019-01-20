@@ -1,6 +1,6 @@
 Welcome to the switchman wiki!
 
-# v0.0.0
+# Switchman v0.0.0
 ## 基本用例：HTTP代理v1
 ### 输入
 1. config.yaml
